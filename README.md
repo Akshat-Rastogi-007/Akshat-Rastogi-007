@@ -11,7 +11,7 @@ Currently working on:
 - 🦀 Exploring Rust for backend and low-level programming
 
 My main tech stack:
-- Java, Spring Boot, Spring Security
+- Java, Spring Boot
 - MySQL, PostgreSQL, Redis
 - Kafka, Docker, Linux
 - Git, CI/CD, Cloud Platforms
