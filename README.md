@@ -23,6 +23,8 @@ Projects I've worked on:
 - MailForge — A secure email system with encryption and authentication
 - EcoSphere — An ESG management platform built with Spring Boot
 
+Connect On -> itsakshat1001@gmail.com
+
 I enjoy learning how systems work internally, designing backend architectures, and building things from ideas.
 
 Feel free to connect and discuss backend development, system design, open-source, or interesting engineering problems.
