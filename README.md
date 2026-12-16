@@ -15,7 +15,7 @@ My main tech stack:
 - MySQL, PostgreSQL, Redis
 - Kafka, Docker, Linux
 - Git, CI/CD, Cloud Platforms
-- Rust (learning)
+- Rust 
 
 Projects I've worked on:
 - TelemetryAgent — A Java-based telemetry collection and monitoring agent
